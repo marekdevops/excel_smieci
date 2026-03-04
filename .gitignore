@@ -1,6 +1,9 @@
 # Pliki wyjściowe (generowane automatycznie)
 *_filled.xlsx
 
+# Szablon Excel
+EXCEL - TEMPLATE.xlsx
+
 # Dane źródłowe (sprawozdania – mogą być wrażliwe)
 *.pdf
 *.xhtml
