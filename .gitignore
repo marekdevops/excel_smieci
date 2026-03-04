@@ -1,0 +1,22 @@
+# Pliki wyjściowe (generowane automatycznie)
+*_filled.xlsx
+
+# Dane źródłowe (sprawozdania – mogą być wrażliwe)
+*.pdf
+*.xhtml
+Out Jednostka Inna.xml
+
+# Lock files LibreOffice/Excel
+.~lock.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude Code
+.claude/
+
+# System
+.DS_Store
+Thumbs.db
